@@ -21,7 +21,7 @@ class AlyraApp extends StatelessWidget {
           child: Text(
             'Alyra',
             style: TextStyle(
-              color: AppColors.primary,
+              color: const Color(0xFFFAF7F2),
               fontSize: 32,
               fontWeight: FontWeight.bold,
             ),

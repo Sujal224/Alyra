@@ -2,7 +2,7 @@ import 'schedule_item.dart';
 
 enum MessageSender { user, assistant }
 
-class chatMessage {
+class ChatMessage {
     final String id;
     final String text;
     final MessageSender sender;
